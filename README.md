@@ -3,7 +3,7 @@
 CameraRoll provides per-player screen rotation for Paper 26.3 through a plugin-controlled resource-pack post effect.
 Its known limitation is that the hand/item being held does not remain in the initial position; this is a Minecraft shader issue, as splitting the hand entity from other entities is currently not possible in 26.3. https://modrinth.com/plugin/rolling-camera-rotation *(link may be delayed in working)*
 
-I built this because it always irritated me how people said it was impossible. And with thanks to JoeFly's https://modrinth.com/resourcepack/upside-down resource pack inspiration.
+**I built this because it always irritated me how people said it was impossible and we would never get a rolling camera - well, now someone can create flying dragons properly.** And with thanks to JoeFly's https://modrinth.com/resourcepack/upside-down resource pack inspiration.
 
 **Watch it work:** https://youtu.be/KV5ikNyKw-w
 ## Recommended view mode
@@ -184,8 +184,8 @@ Examples:
 
 ```text
 /cameraroll set self 90 1s wide
-/cameraroll set Reezarn_ 180 20t crop
-/cameraroll set Reezarn_ -90 500ms wide
+/cameraroll set Rezann_ 180 20t crop
+/cameraroll set Rezann_ -90 500ms wide
 ```
 
 ### Reset rotation
