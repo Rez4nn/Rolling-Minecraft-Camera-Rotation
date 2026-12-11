@@ -1,0 +1,11 @@
+resource-pack:
+  url: ''
+
+examples:
+  elytra-barrel-roll:
+    enabled: false
+    duration-ticks: 18
+    cooldown-ticks: 24
+    degrees: 360.0
+    view-mode: wide
+    invert-strafe-direction: false

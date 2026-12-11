@@ -1,0 +1,16 @@
+name: CameraRoll
+version: '0.1.0-SNAPSHOT'
+main: dev.cameraroll.CameraRollPlugin
+api-version: '26.3'
+description: Plugin-controlled camera roll through a vanilla resource-pack post effect.
+authors: [Rezann_]
+softdepend: [Nexo, Oraxen, ItemsAdder, BetterModel, ModelEngine]
+commands:
+  cameraroll:
+    description: Test or control your camera roll.
+    usage: /cameraroll
+    permission: cameraroll.command
+permissions:
+  cameraroll.command:
+    description: Allows use of the CameraRoll command.
+    default: op
