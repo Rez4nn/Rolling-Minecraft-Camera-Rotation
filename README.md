@@ -247,7 +247,7 @@ Runs one complete 360-degree rotation. The default duration is four seconds and 
 ## Elytra barrel-roll example
 
 The included example is disabled by default. Enable it in `plugins/CameraRoll/config.yml`:
-Press the "F" key while in flight to spin the camera.
+
 ```yaml
 examples:
   elytra-barrel-roll:
