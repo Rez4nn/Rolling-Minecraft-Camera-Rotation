@@ -5,6 +5,7 @@ Its known limitation is that the hand/item being held does not remain in the ini
 
 I built this because it always irritated me how people said it was impossible. And with thanks to JoeFly's https://modrinth.com/resourcepack/upside-down resource pack inspiration, they made it possible.
 
+**Watch it work:** https://youtu.be/KV5ikNyKw-w
 ## Recommended view mode
 
 Prefer `RollViewMode.WIDE` for normal integrations.
